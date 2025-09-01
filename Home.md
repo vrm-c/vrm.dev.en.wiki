@@ -5,6 +5,6 @@
 ```
 $ git switch -c merge/topic
 $ git fetch ja master
-$ git merge ja master
+$ git merge ja/master
 $ npm run build
 ```
